@@ -1,0 +1,13 @@
+# Dataset
+spam.csv
+
+# Trained model files
+spam_model.pkl
+vectorizer.pkl
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
